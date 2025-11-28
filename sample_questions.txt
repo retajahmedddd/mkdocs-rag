@@ -1,0 +1,5 @@
+How do I install MkDocs and build documentation?
+How do I configure the theme in mkdocs.yml?
+What does mkdocs serve do and when should I use it?
+How to add plugins to MkDocs?
+Where is the configuration reference?

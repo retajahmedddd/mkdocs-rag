@@ -1,0 +1,23 @@
+## How to run
+
+1. Create a Python venv and install requirements:
+   python -m venv venv
+   source venv/bin/activate
+   pip install -r requirements.txt
+
+2. Ingest docs and create vector DB:
+   python ingest.py --repo https://github.com/mkdocs/mkdocs --use-chroma
+
+   Optional flags:
+     --chunk-tokens 500
+     --overlap 100
+     --embedding openai|sbert
+     --persist-dir ./chroma_db
+
+   If using OpenAI embeddings, set environment variable OPENAI_API_KEY.
+
+3. Run Streamlit app:
+   streamlit run app_streamlit.py
+
+4. Example queries:
+   see sample_questions.txt
